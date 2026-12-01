@@ -1,75 +1,40 @@
 {
-  "generatedAt": "2026-11-27T09:10:00+09:00",
+  "generatedAt": "2026-12-01T09:20:00+09:00",
   "items": [
     {
-      "date": "2026-11-26",
-      "title": "Sber、GigaChat 4をオープンソース公開",
-      "summary": "旗艦GigaChat4-708B-A41B（総708B／active41BのMoE）、100万トークンのコンテキスト対応。",
-      "url": "https://x.com/i/trending",
-      "source": "X News"
+      "date": "2026-11-30",
+      "title": "Anthropic、次世代モデルの事前学習を1月以降に延期",
+      "summary": "Amodei氏のエッセイによると、11月から少なくとも6週間遅らせ、モデルの重み（中身のデータ）の安全管理と、望ましい振る舞いへの仕上げ（アラインメント）の改善に充てる。特定の事故への対応ではない、との説明。",
+      "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+      "source": "TechCrunch"
     },
     {
-      "date": "2026-11-26",
-      "title": "Ant Group、画像生成Ming-Image-0.2-Designをオープン公開",
-      "summary": "6BパラメータでAA-Image-T2I v2.1が1,095 Elo。ベンチ上の数値で、実用での優劣は別途確認が必要。",
-      "url": "https://x.com/i/trending",
-      "source": "X News"
+      "date": "2026-11-30",
+      "title": "OpenAI、「超知能にも段階的な上限を」と提案",
+      "summary": "Altman氏とBrockman氏が「未来の主導権は人間が持つべき」とする文章を公開。能力の節目を越える前に、十分な安全策を示すべきだと主張した。",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+      "source": "OpenAI"
     },
     {
-      "date": "2026-11-26",
-      "title": "GPT-6.2 AstraがGDPxリーダーボードで首位",
-      "summary": "専門家タスク206件で19.3%、Claude Fable 5.2は16.4%。1つのリーダーボードの結果で、全用途の優劣ではない。",
-      "url": "https://x.com/i/trending",
-      "source": "X News"
+      "date": "2026-12-01",
+      "title": "Google、Gemini 2.5向けAPIを新しいモデルへ自動転送",
+      "summary": "12/1から、gemini-2.5-proへのリクエストはGemini 3.8 Flashへ、2.5-flashは3.5 Flash-Liteへ転送され、料金も転送先に従う（公式の更新履歴）。",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "source": "Google"
     },
     {
-      "date": "2026-11-26",
-      "title": "中国勢の旗艦モデル、2027年にずれ込む見通し",
-      "summary": "GLM-5.5やKimi K4の延期が報じられている。蒸留対策や半導体規制が背景との見方（報道ベース）。",
-      "url": "https://x.com/i/trending",
-      "source": "X News"
+      "date": "2026-12-01",
+      "title": "Gemini 4 Argonの導入価格が終わり、料金が倍に",
+      "summary": "12/1から、入力は100万トークンあたり2ドル→4ドル、出力は10ドル→20ドル（公式の料金表）。",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "source": "Google"
     },
     {
-      "date": "2026-11-26",
-      "title": "Google、Antigravityの Gemini 利用枠をリセット",
-      "summary": "11/26に実施。ホリデー期のエージェント開発向け。",
-      "url": "https://x.com/i/trending",
-      "source": "X News"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "Google、コーディングエージェント向けGemini API CLIを公開",
-      "summary": "オープンソースの単一バイナリで、テキスト推論・画像生成・ファイル解析などを扱える。Claude Codeなど他のエージェントからも呼べる設計。",
-      "url": "https://x.com/i/trending",
-      "source": "X News"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "AnthropicのAI意思決定をめぐる報道に、業界から反論",
-      "summary": "Axiosが、AIが人間を上回る分野では判断を委ねるべきとの内部見解を報道。Amodei氏は人間の管理が必要だと強く否定。",
-      "url": "https://x.com/i/trending",
-      "source": "X News"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "OpenAI、対数パープレキシティを知能の共通指標にと提案",
-      "summary": "Pachocki氏が、ラボ共通の進捗指標として提案。ただし1指標では能力の中身までは測れない。",
-      "url": "https://x.com/i/trending",
-      "source": "X News"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "ObsidianがAIコネクタを公開",
-      "summary": "Claude・ChatGPT・Grokなどのエージェントがローカルのメモ保管庫を読み書きできるように。",
-      "url": "https://x.com/i/trending",
-      "source": "X News"
-    },
-    {
-      "date": "2026-11-25",
-      "title": "謎のコーディングモデルHungerGが話題",
-      "summary": "OpenCodeとQoderで無料提供中（Qoderは11/30まで）。100万コンテキストで速いとの声。正体は未確認。",
-      "url": "https://x.com/i/trending",
-      "source": "X News"
+      "date": "2026-11-30",
+      "title": "Google、検索履歴は残したままAI学習だけ外せる設定を追加",
+      "summary": "Search、Maps、Shoppingの今後の利用を、生成AIの学習に使わない選択ができるようになる。今後数か月で世界向けに順次公開。",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google"
     }
   ],
   "lineups": [
