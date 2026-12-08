@@ -1,33 +1,33 @@
 {
-  "generatedAt": "2026-12-03T09:20:00+09:00",
+  "generatedAt": "2026-12-08T09:08:35+09:00",
   "items": [
     {
-      "date": "2026-12-02",
-      "title": "OpenAI、プロアクティブなアシスタント「dots」をChatGPT Plusに世界展開",
-      "summary": "Plus・Pro・Business各プランで世界的に利用可能に。EEA・英国・スイスにも拡大。Enterpriseでは既定で有効（公式ブログ）。",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
-      "source": "OpenAI"
+      "date": "2026-12-07",
+      "title": "GitHub、コーディングエージェント「Copilot Fusion」を一般提供",
+      "summary": "ターンごとに使うモデル、作業の組み方、推論の強さを選ぶ。Standard／High／Maxの3段階で、全Copilotプラン向け。公式ブログは、Artificial Analysis Coding Agent IndexでFusion Maxが首位、Claude Code＋Opus 5.5（max）の約3分の1のタスク単価、と説明。",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub"
+    },
+    {
+      "date": "2026-12-05",
+      "title": "OpenAIとAnthropic、未公開モデルの試験でネットを守る暗号の弱点を見つけたと共同声明",
+      "summary": "弱点は基礎の数学にあり、以前から存在したという。NISTの耐量子標準には影響せず、公衆への差し迫った脅威ではない。米国政府に報告済み。自社の耐量子暗号への移行を2027年前半に前倒し。手法や発見時期は非公開（OpenAI公式）。",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+      "source": "OpenAI / Anthropic"
+    },
+    {
+      "date": "2026-12-04",
+      "title": "AlibabaのQwen、オープンウェイト「Qwen4-35B-A3B」を公開",
+      "summary": "Qwen4世代のオープンモデル。名前のとおり総350億、1トークンあたり約30億を使うMoEで、画像も入力できる。ネイティブ100万トークン。Hugging FaceでApache 2.0（モデルカード）。",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "source": "Qwen"
     },
     {
       "date": "2026-12-02",
-      "title": "AWS、AnthropicとOpenAIのモデルを自社データセンターで動かせる「AI Factories」を拡大",
-      "summary": "Bedrock経由で、Claudeなどを顧客のデータセンター内で推論できる。データを外に出したくない用途向け（AWS発表）。",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ai-factories-frontiermodels-on-premises/",
-      "source": "AWS"
-    },
-    {
-      "date": "2026-12-03",
-      "title": "Google、リアルタイム音声の「Gemini 4 Live」と同時通訳「Live Translate」を発表",
-      "summary": "より速い音声対話と、70以上の言語のライブ翻訳（Google公式ブログ）。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-      "source": "Google"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "AWS、高速なオープンウェイトモデル「Amazon Ergo」を発表",
-      "summary": "コーディングやエージェント用途向け。Bedrockで入力100万トークン1ドル、毎秒400トークン超の出力。再生速度を上げるTurboモードは限定プレビュー。エージェントの守るべきルールを定める「Greenlight」も同時に発表（公式ブログ）。",
-      "url": "https://aws.amazon.com/blogs/aws/aws-builds-for-more-ambitious-agents/",
-      "source": "AWS"
+      "title": "OpenAI、旧Cursorの「Grok Build」へのモデル提供を続けることでSpaceXと合意",
+      "summary": "11月12日開始予定だった遮断方針を撤回。OpenAIモデルはGrok Build（旧Cursor）で引き続き使え、Astra系もより多くの開発者・企業へ広げる、という発表（TechCrunchがOpenAI声明を引用）。",
+      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+      "source": "TechCrunch"
     }
   ],
   "lineups": [
@@ -326,7 +326,7 @@
     {
       "name": "Cursor",
       "kind": "IDE",
-      "note": "VS Code フォークの AI ネイティブ IDE。複数社のモデル＋自前 Composer を選べる。Grok 4.7 は公式モデルカードで全プラン利用可。OpenAI は SpaceX 買収後の契約を巻き戻し、2026-11-12 にモデル提供を止める予定（公式）。Anthropic は Claude 向け計算資源を増やす、という報道。"
+      "note": "2026-11-30、SpaceXがCursorをGrok Buildに改称（TechCrunch等）。VS CodeフォークのAIネイティブIDEで、複数社のモデルを選べる。OpenAIは11/12開始予定のモデル遮断を、2026-12-02のSpaceXとの新合意で撤回し、提供継続。"
     },
     {
       "name": "Claude Code",
@@ -376,7 +376,7 @@
     {
       "name": "Grok Build",
       "kind": "CLI / コーディングエージェント",
-      "note": "xAI 公式のコーディングエージェント。Grok 4.7 のデフォルト先（公式モデルカード）。x.ai/build と CLI。Cursor と並んで 4.7 の初期投入先。"
+      "note": "xAI／SpaceX側のコーディングエージェント。Grok 4.7のデフォルト先（公式モデルカード）。2026-11-30にCursorブランドを統合し、デスクトップとCLIをGrok Buildとして案内。OpenAIモデルも12/2の合意で継続。"
     },
     {
       "name": "Cline",
@@ -436,9 +436,9 @@
       "note": "2026-09-03 リリースノート。限定組織へ先行。Plus / Pro / Business / Enterprise と API・Bedrock / Azure は数日で拡大予定、と案内。Advanced cybersecurity は Trusted Access / Daybreak 系の防御用途に制限。"
     },
     {
-      "what": "Cursor から OpenAI モデルが外れる",
-      "when": "2026-11-12（OpenAI 公式の proposed shutoff）",
-      "note": "OpenAI 公式。SpaceX 買収後の契約巻き戻し。現行モデルはそれまで残し、今後の新モデルは載せない。開発者は Codex 直か他モデルへ。"
+      "what": "OpenAIモデルのGrok Build（旧Cursor）への提供は継続",
+      "when": "撤回（2026-12-02、OpenAIとSpaceXの新合意）",
+      "note": "11月12日の遮断予定は延長ののち、12月2日にOpenAIが撤回。OpenAIモデルはGrok Build（旧Cursor）で継続。Astra系の提供拡大も表明。"
     },
     {
       "what": "Salesforce in Claude のオープンベータ",
