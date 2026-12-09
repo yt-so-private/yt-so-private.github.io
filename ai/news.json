@@ -1,33 +1,26 @@
 {
-  "generatedAt": "2026-12-08T09:08:35+09:00",
+  "generatedAt": "2026-12-09T09:04:56+09:00",
   "items": [
     {
+      "date": "2026-12-08",
+      "title": "Google、画像モデル「Nano Banana 3」を公開",
+      "summary": "公式は「いちばん精密な画像モデル」と説明。画像の一部だけを選んで直し、背景・物体・文字をレイヤーに分け、透明背景も出せる。多ターンの編集でも構図やキャラクターを保つ、という。Geminiアプリ、Google検索、API、AI Studioなどに展開。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "source": "Google"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Meta、小型モデル「Muse Ember 1.1」を公開",
+      "summary": "いちばん小さい効率枠の更新。エージェント・コーディング・マルチモーダルで前版より強く、タスクあたりのコストは約半分、と同社。Muse CodeとMeta Model API。12月15日まで無料。その後は入力$0.07／出力$0.35／1Mで、1.0より30%安い。長文の割増なし。",
+      "url": "https://research.meta.ai/blog/muse-ember-1-1",
+      "source": "Meta"
+    },
+    {
       "date": "2026-12-07",
-      "title": "GitHub、コーディングエージェント「Copilot Fusion」を一般提供",
-      "summary": "ターンごとに使うモデル、作業の組み方、推論の強さを選ぶ。Standard／High／Maxの3段階で、全Copilotプラン向け。公式ブログは、Artificial Analysis Coding Agent IndexでFusion Maxが首位、Claude Code＋Opus 5.5（max）の約3分の1のタスク単価、と説明。",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "GitHub"
-    },
-    {
-      "date": "2026-12-05",
-      "title": "OpenAIとAnthropic、未公開モデルの試験でネットを守る暗号の弱点を見つけたと共同声明",
-      "summary": "弱点は基礎の数学にあり、以前から存在したという。NISTの耐量子標準には影響せず、公衆への差し迫った脅威ではない。米国政府に報告済み。自社の耐量子暗号への移行を2027年前半に前倒し。手法や発見時期は非公開（OpenAI公式）。",
-      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
-      "source": "OpenAI / Anthropic"
-    },
-    {
-      "date": "2026-12-04",
-      "title": "AlibabaのQwen、オープンウェイト「Qwen4-35B-A3B」を公開",
-      "summary": "Qwen4世代のオープンモデル。名前のとおり総350億、1トークンあたり約30億を使うMoEで、画像も入力できる。ネイティブ100万トークン。Hugging FaceでApache 2.0（モデルカード）。",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "source": "Qwen"
-    },
-    {
-      "date": "2026-12-02",
-      "title": "OpenAI、旧Cursorの「Grok Build」へのモデル提供を続けることでSpaceXと合意",
-      "summary": "11月12日開始予定だった遮断方針を撤回。OpenAIモデルはGrok Build（旧Cursor）で引き続き使え、Astra系もより多くの開発者・企業へ広げる、という発表（TechCrunchがOpenAI声明を引用）。",
-      "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
-      "source": "TechCrunch"
+      "title": "ニューヨーク・タイムズ、Grokの学習利用でSpaceXのAI部門を提訴",
+      "summary": "12月7日、サンフランシスコの連邦地裁に提訴。タイムズの記事を許可なくGrokの学習と運用に使い、本文をそのまま出したり近い言い換えをしたりする、と主張。購読やライセンス事業を損なうとし、損害賠償や差止めを求める（The Verge）。",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+      "source": "The Verge"
     }
   ],
   "lineups": [
@@ -165,9 +158,9 @@
           "note": "Pro 枠。公式カタログでは Preview。長文・科学寄りの重い仕事向け、という第三者の位置づけ。本番は 3.7 Flash が先。"
         },
         {
-          "name": "Nano Banana 2 / Pro",
+          "name": "Nano Banana 3 / 2 / Pro",
           "role": "multimodal",
-          "note": "Gemini の画像生成ファミリー。2 は Gemini 3.1 Flash Image（速さ）、Pro は Gemini 3 Pro Image（高精細）。Gemini アプリ / API / Cloud。Omni Flash は短尺動画の Preview。"
+          "note": "2026-12-08 Google公式。Nano Banana 3は画像の一部編集、レイヤー分割、透明背景、多ターンでも保つ一貫性が売りで、公式は「いちばん精密な画像モデル」と説明。前の2は速さ寄り（Gemini 3.1 Flash Image）、Proは高精細（Gemini 3 Pro Image）。Geminiアプリ / API / Cloud。"
         },
         {
           "name": "EmbeddingGemma 2",
@@ -228,6 +221,11 @@
           "name": "Muse Glimmer",
           "role": "open",
           "note": "2026-08-10 公開のオープンウェイト。公式は 30B・Apache 2.0・ローカルの常時エージェント向け。テキスト＋画像入力。量子化で 24–32GB 帯の単一 GPU / Mac を想定。Hugging Face（meta-models）と Meta の開発者ドキュメント。"
+        },
+        {
+          "name": "Muse Ember 1.1",
+          "role": "cheap",
+          "note": "2026-12-08 公式。Metaのいちばん小さい効率枠の更新。エージェント・コーディング・マルチモーダルで1.0より強く、タスクあたりコストは約半分、と同社。サブエージェント向き。Muse CodeとMeta Model API（muse-ember-1.1）。12月15日まで無料、その後は入力$0.07／出力$0.35／1M（1.0より30%安）。長文の割増なし。"
         }
       ]
     },
@@ -532,22 +530,22 @@
     },
     {
       "use": "画像",
-      "sourceNote": "今日点の目安。専用の画像生成は Google 公式の Nano Banana 系列。テキストモデルの「画像入力」とは別物。画像 Arena の生ボードは今回直接は開いていない。",
+      "sourceNote": "今日点の目安。専用の画像生成は Google 公式の Nano Banana 系列。2026-12-08にNano Banana 3を公開し、公式は「いちばん精密な画像モデル」と説明。テキストモデルの「画像入力」とは別物。画像 Arena の生ボードは今回直接は開いていない。",
       "ranks": [
         {
           "place": 1,
-          "name": "Nano Banana Pro（Gemini 3 Pro Image）",
-          "why": "公式が「いちばん難しいビジュアル」向けと書く。高精細・ブランド一貫・精密な制御。"
+          "name": "Nano Banana 3",
+          "why": "2026-12-08公開。公式が最良・最も精密と説明。部分編集、レイヤー分割、透明背景。"
         },
         {
           "place": 2,
-          "name": "Nano Banana 2（Gemini 3.1 Flash Image）",
-          "why": "速さ寄り。4K、参照画像、Gemini アプリの既定。量を回すとき。"
+          "name": "Nano Banana Pro（Gemini 3 Pro Image）",
+          "why": "ひとつ前の高精細枠。ブランド一貫・精密な制御。"
         },
         {
           "place": 3,
-          "name": "GPT-5.6 / Grok 4.7（画像入力）",
-          "why": "どちらもテキスト＋画像入力は公式スペック。生成専用モデルではない。会話の中で絵を読む用途。"
+          "name": "Nano Banana 2（Gemini 3.1 Flash Image）",
+          "why": "速さ寄り。4K、参照画像。量を回すとき。"
         }
       ]
     },
