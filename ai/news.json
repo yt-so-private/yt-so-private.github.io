@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-09T09:04:56+09:00",
+  "generatedAt": "2026-12-10T09:10:00+09:00",
   "items": [
+    {
+      "date": "2026-12-09",
+      "title": "Google、Geminiエージェントを世界のビジネス向けに拡大",
+      "summary": "12月9日、Pichai氏が発表。Workspaceと外部クラウドのデータをつなぎ、繰り返しの調整作業を任せられる「minis」（プレビュー）を追加。管理者はClaude Opus 5.5／Sonnet 5.5を選べ、OpenAIモデルも来週プレビュー予定、と同社。",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "source": "Google"
+    },
     {
       "date": "2026-12-08",
       "title": "Google、画像モデル「Nano Banana 3」を公開",
