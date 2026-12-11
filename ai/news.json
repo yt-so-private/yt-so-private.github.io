@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-10T09:10:00+09:00",
+  "generatedAt": "2026-12-11T09:10:00+09:00",
   "items": [
+    {
+      "date": "2026-12-10",
+      "title": "ゲッティ、Stable Diffusionを巡る英控訴審で敗訴",
+      "summary": "12月10日、ロンドンの控訴裁がStable Diffusionは著作権を侵害しないと判断。昨年の高等法院判決を支持した（TNW報道）。画像生成AIの学習をめぐる訴訟の一つの区切り。",
+      "url": "https://www.aienews.org/digest/2026-12-10/",
+      "source": "TNW（aienews.org経由）"
+    },
     {
       "date": "2026-12-09",
       "title": "Google、Geminiエージェントを世界のビジネス向けに拡大",
