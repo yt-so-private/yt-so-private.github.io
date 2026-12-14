@@ -1,6 +1,34 @@
 {
-  "generatedAt": "2026-12-11T09:10:00+09:00",
+  "generatedAt": "2026-12-14T09:20:00+09:00",
   "items": [
+    {
+      "date": "2026-12-11",
+      "title": "OpenAI、新旗艦「GPT-6.3 Astra」を公開",
+      "summary": "12月11日発表。コーディングやプロの仕事向けで、音声・動画を直接理解でき、1日以上同じ作業を続ける「persistent mode」も追加。公式はTerminal-Bench 4.1で自社比較の他モデルを上回ると説明（ベンダー数字）。ChatGPT Plus/Pro/Businessの利用枠は6.2比で3倍、APIは速度25%向上、と同社。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "source": "OpenAI"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Anthropic、AI研究開発の壊滅リスク評価を「不確実」に変更",
+      "summary": "自動化されたAI研究開発の壊滅的リスクを、もう「低い」と言い切れないと同社が評価を更新。ミスアラインメントのリスクは上がったが、評価自体は低いまま、とのこと。",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "source": "Anthropic"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Google、音声認識「Gemini Transcribe 1／Live 1」を公開",
+      "summary": "12月10日。Liveはリアルタイムの音声エージェントや電話向け、無印は最長8時間の長尺音声向け。カスタム用語を1,000件まで追加可能。Gemini API・AI Studio、YouTube自動字幕などで提供開始。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "source": "Google"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Claude Duet、リサーチプレビューを終了",
+      "summary": "Anthropicが12月10日に更新を公開。先回りして動くエージェント機能がプレビューを卒業した（詳細は公式の更新情報）。",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "source": "Anthropic"
+    },
     {
       "date": "2026-12-10",
       "title": "ゲッティ、Stable Diffusionを巡る英控訴審で敗訴",
