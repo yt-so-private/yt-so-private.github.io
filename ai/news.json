@@ -1,6 +1,13 @@
 {
-  "generatedAt": "2026-12-14T09:20:00+09:00",
+  "generatedAt": "2026-12-15T09:10:00+09:00",
   "items": [
+    {
+      "date": "2026-12-14",
+      "title": "Viteの重大脆弱性、AIコーディングツールの認証情報を狙うバックドアに悪用",
+      "summary": "開発サーバーをネットワーク公開（--host等）している場合、8.3.7／8.2.5／8.1.7／7.3.8／6.4.6へ更新を。Claude Code・Codex・Gemini CLIなどの認証情報を盗む手口が報告され、米CISAの対応期限は12月14日（AI Briefing報道）。更新後は鍵のローテーションも。",
+      "url": "https://aibriefing.io/brief/2026-12-14/",
+      "source": "AI Briefing"
+    },
     {
       "date": "2026-12-11",
       "title": "OpenAI、新旗艦「GPT-6.3 Astra」を公開",
@@ -49,20 +56,6 @@
       "summary": "公式は「いちばん精密な画像モデル」と説明。画像の一部だけを選んで直し、背景・物体・文字をレイヤーに分け、透明背景も出せる。多ターンの編集でも構図やキャラクターを保つ、という。Geminiアプリ、Google検索、API、AI Studioなどに展開。",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
       "source": "Google"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Meta、小型モデル「Muse Ember 1.1」を公開",
-      "summary": "いちばん小さい効率枠の更新。エージェント・コーディング・マルチモーダルで前版より強く、タスクあたりのコストは約半分、と同社。Muse CodeとMeta Model API。12月15日まで無料。その後は入力$0.07／出力$0.35／1Mで、1.0より30%安い。長文の割増なし。",
-      "url": "https://research.meta.ai/blog/muse-ember-1-1",
-      "source": "Meta"
-    },
-    {
-      "date": "2026-12-07",
-      "title": "ニューヨーク・タイムズ、Grokの学習利用でSpaceXのAI部門を提訴",
-      "summary": "12月7日、サンフランシスコの連邦地裁に提訴。タイムズの記事を許可なくGrokの学習と運用に使い、本文をそのまま出したり近い言い換えをしたりする、と主張。購読やライセンス事業を損なうとし、損害賠償や差止めを求める（The Verge）。",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
-      "source": "The Verge"
     }
   ],
   "lineups": [
