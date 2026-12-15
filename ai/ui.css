@@ -134,7 +134,8 @@ a { color: var(--accent); }
 .wrap {
   position: relative;
   z-index: 1;
-  max-width: 44rem;
+  max-width: min(44rem, 100%);
+  min-width: 0;
   margin: 0 auto;
   padding: 0.35rem max(1rem, env(safe-area-inset-right)) max(2.4rem, env(safe-area-inset-bottom)) max(1rem, env(safe-area-inset-left));
 }
@@ -208,15 +209,43 @@ h1 {
 }
 .theme:active { transform: translateY(1px); }
 
-.tabs {
+.tabbar {
   position: sticky;
   top: 0;
   z-index: 5;
+  min-width: 0;
+  max-width: 100%;
+  margin: 0.85rem 0 0;
+}
+.tabbar::before,
+.tabbar::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 3rem;
+  z-index: 2;
+  pointer-events: none;
+  opacity: 0;
+}
+.tabbar::before {
+  left: 0;
+  background: linear-gradient(to right, var(--bg), transparent);
+}
+.tabbar::after {
+  right: 0;
+  background: linear-gradient(to right, transparent, var(--bg) 72%);
+}
+.tabbar:has(.tabs.fade-start)::before,
+.tabbar:has(.tabs.fade-end)::after { opacity: 1; }
+.tabs {
   display: flex;
   gap: 0.4rem;
+  min-width: 0;
+  max-width: 100%;
   overflow-x: auto;
   overscroll-behavior-x: contain;
-  margin: 0.85rem 0 0;
+  margin: 0;
   padding: 0.55rem 0 0.7rem;
   background: var(--bg);
   border-bottom: 1px solid var(--line);
@@ -224,12 +253,20 @@ h1 {
 }
 .tabs::-webkit-scrollbar { display: none; }
 .tabs.fade-end {
-  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 1.4rem), transparent);
-  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 1.4rem), transparent);
+  -webkit-mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 3.25rem), rgba(0, 0, 0, 0.35) calc(100% - 1.4rem), transparent);
+  mask-image: linear-gradient(to right, #000 0, #000 calc(100% - 3.25rem), rgba(0, 0, 0, 0.35) calc(100% - 1.4rem), transparent);
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: 100% 100%;
+  mask-size: 100% 100%;
+}
+.tabs.fade-start:not(.fade-end) {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 1.6rem, #000 100%);
+  mask-image: linear-gradient(to right, transparent, #000 1.6rem, #000 100%);
 }
 .tabs.fade-start.fade-end {
-  -webkit-mask-image: linear-gradient(to right, transparent, #000 1.2rem, #000 calc(100% - 1.4rem), transparent);
-  mask-image: linear-gradient(to right, transparent, #000 1.2rem, #000 calc(100% - 1.4rem), transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 1.6rem, #000 calc(100% - 3.25rem), rgba(0, 0, 0, 0.35) calc(100% - 1.4rem), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 1.6rem, #000 calc(100% - 3.25rem), rgba(0, 0, 0, 0.35) calc(100% - 1.4rem), transparent);
 }
 .tabs button {
   flex: 0 0 auto;
@@ -566,6 +603,32 @@ h1 {
 }
 .rank .fold { grid-column: 2; }
 
+.more-fold {
+  appearance: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 2.75rem;
+  margin: 0.85rem 0 0;
+  padding: 0.45rem 1rem;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--card);
+  color: var(--accent);
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  box-shadow: var(--shadow);
+}
+.sheet > .more-fold { margin: 0; }
+@media (hover: hover) {
+  .more-fold:hover { border-color: var(--ink); }
+}
+.more-fold:active { transform: translateY(1px); }
+
 .empty, .banner {
   margin: 0.2rem 0 0;
   padding: 0.95rem 1rem;
@@ -603,12 +666,12 @@ footer {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .chev, .theme { transition: none; }
-  .theme:active { transform: none; }
+  .chev, .theme, .more-fold { transition: none; }
+  .theme:active, .more-fold:active { transform: none; }
 }
 
 @media (prefers-contrast: more) {
-  .card, .acc, .tabs button, .theme, .chip { border-width: 2px; }
+  .card, .acc, .tabs button, .theme, .chip, .more-fold { border-width: 2px; }
 }
 
 @media (forced-colors: active) {
@@ -616,6 +679,7 @@ footer {
     background: Highlight;
     color: HighlightText;
   }
-  .card, .acc, .tabs button, .theme, .chip { border-color: CanvasText; }
+  .card, .acc, .tabs button, .theme, .chip, .more-fold { border-color: CanvasText; }
+  .tabbar::before, .tabbar::after { display: none; }
   .kicker::before, .dot, .timeline .card::before { forced-color-adjust: auto; }
 }

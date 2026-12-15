@@ -137,11 +137,18 @@
       sections.forEach(function (section, i) {
         var on = i === index;
         section.hidden = !on;
-        var tab = tabs.children[i];
+        var tab = tabs.querySelector("#tab-" + i);
+        if (!tab) return;
         tab.setAttribute("aria-selected", on ? "true" : "false");
         tab.tabIndex = on ? 0 : -1;
       });
       try { sessionStorage.setItem("de.tab." + lessonDate(), String(index)); } catch (e) {}
+    }
+
+    function updateTabFade() {
+      var max = tabs.scrollWidth - tabs.clientWidth;
+      tabs.classList.toggle("fade-end", max > 2 && tabs.scrollLeft < max - 2);
+      tabs.classList.toggle("fade-start", tabs.scrollLeft > 2);
     }
 
     sections.forEach(function (section, i) {
@@ -154,14 +161,29 @@
       section.setAttribute("role", "tabpanel");
       section.id = "panel-" + i;
       section.setAttribute("aria-labelledby", tab.id);
-      tab.addEventListener("click", function () { select(i); });
+      tab.addEventListener("click", function () {
+        select(i);
+        var left = tab.offsetLeft;
+        var right = left + tab.offsetWidth;
+        var edge = 36;
+        if (left < tabs.scrollLeft + edge) tabs.scrollLeft = Math.max(0, left - edge);
+        else if (right > tabs.scrollLeft + tabs.clientWidth - edge) tabs.scrollLeft = right - tabs.clientWidth + edge;
+      });
       tabs.appendChild(tab);
     });
 
+    var bar = document.createElement("div");
+    bar.className = "tabbar";
+    bar.appendChild(tabs);
     var header = main.querySelector("header");
-    if (header) header.insertAdjacentElement("afterend", tabs);
-    else main.insertBefore(tabs, sections[0]);
+    if (header) header.insertAdjacentElement("afterend", bar);
+    else main.insertBefore(bar, sections[0]);
     select(initial);
+    tabs.addEventListener("scroll", updateTabFade, { passive: true });
+    window.addEventListener("resize", updateTabFade);
+    if (window.ResizeObserver) new ResizeObserver(updateTabFade).observe(tabs);
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(updateTabFade);
+    requestAnimationFrame(updateTabFade);
   }
 
   function markDate() {
