@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-15T09:10:00+09:00",
+  "generatedAt": "2026-12-16T09:10:00+09:00",
   "items": [
+    {
+      "date": "2026-12-15",
+      "title": "Google、判定特化モデル「Gemini Decision 2」を公開",
+      "summary": "12月15日。文章を書かず、テキスト・画像・音声・動画・PDFと固定の質問を渡すと各選択肢の確率スコアを一度に返すタイプ。出力トークン課金なしで入力100万トークン0.10ドル（同社）。Gemini 1より高速とのこと。AI StudioとGemini for businessで提供。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Anthropic、フロンティアAI開発元に独立評価者を置く法整備を提案",
+      "summary": "12月15日公開の7原則。壊滅的リスクの強い証拠が出たら政府が動けるようにする法律を2027年に、という内容（Unite AI報道）。",
+      "url": "https://aienews.org/digest/2026-12-16/",
+      "source": "Unite AI（aienews.org経由）"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Gemini、Macでのコンピュータ操作機能を無料開放",
+      "summary": "MacのアプリとGeminiをつなぎ、画面操作（computer use）を無料ユーザーにも提供すると発表（Digital Trends／The Verge報道）。",
+      "url": "https://aienews.org/digest/2026-12-16/",
+      "source": "Digital Trends（aienews.org経由）"
+    },
     {
       "date": "2026-12-14",
       "title": "Viteの重大脆弱性、AIコーディングツールの認証情報を狙うバックドアに悪用",
@@ -42,20 +63,6 @@
       "summary": "12月10日、ロンドンの控訴裁がStable Diffusionは著作権を侵害しないと判断。昨年の高等法院判決を支持した（TNW報道）。画像生成AIの学習をめぐる訴訟の一つの区切り。",
       "url": "https://www.aienews.org/digest/2026-12-10/",
       "source": "TNW（aienews.org経由）"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Google、Geminiエージェントを世界のビジネス向けに拡大",
-      "summary": "12月9日、Pichai氏が発表。Workspaceと外部クラウドのデータをつなぎ、繰り返しの調整作業を任せられる「minis」（プレビュー）を追加。管理者はClaude Opus 5.5／Sonnet 5.5を選べ、OpenAIモデルも来週プレビュー予定、と同社。",
-      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-      "source": "Google"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Google、画像モデル「Nano Banana 3」を公開",
-      "summary": "公式は「いちばん精密な画像モデル」と説明。画像の一部だけを選んで直し、背景・物体・文字をレイヤーに分け、透明背景も出せる。多ターンの編集でも構図やキャラクターを保つ、という。Geminiアプリ、Google検索、API、AI Studioなどに展開。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "source": "Google"
     }
   ],
   "lineups": [
