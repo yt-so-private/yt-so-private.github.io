@@ -24,6 +24,8 @@
   };
   const ROLE_ORDER = ["flagship", "balanced", "cheap", "code", "multimodal", "open"];
   const THEME_KEY = "ai-news-theme";
+  const NEWS_CAP = 4;
+  const LIST_CAP = 6;
   const clampWatch = [];
 
   const $ = (id) => document.getElementById(id);
@@ -235,6 +237,37 @@
     return foot;
   }
 
+  function capCards(root, limit) {
+    const cards = Array.prototype.slice.call(root.querySelectorAll("article.card"));
+    if (cards.length <= limit) return null;
+    const hidden = [];
+    cards.forEach((card, i) => {
+      if (i < limit) return;
+      card.hidden = true;
+      hidden.push(card);
+    });
+    Array.prototype.forEach.call(root.querySelectorAll("section.group"), (group) => {
+      const any = Array.prototype.some.call(group.querySelectorAll("article.card"), (card) => !card.hidden);
+      if (any) return;
+      group.hidden = true;
+      hidden.push(group);
+    });
+    const rest = cards.length - limit;
+    const btn = el("button", "more-fold");
+    btn.type = "button";
+    tx(btn, "もっと");
+    btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-label", "もっと（残り" + rest + "件）");
+    btn.addEventListener("click", () => {
+      hidden.forEach((node) => {
+        node.hidden = false;
+      });
+      btn.remove();
+      requestAnimationFrame(refreshClamps);
+    });
+    return btn;
+  }
+
   function renderNews(items, year) {
     const nodes = [heading(TAB_LABELS.news)];
     if (!items.length) {
@@ -292,6 +325,8 @@
       });
       sheet.appendChild(group);
     });
+    const more = capCards(sheet, NEWS_CAP);
+    if (more) sheet.appendChild(more);
     nodes.push(sheet);
     return nodes;
   }
@@ -366,6 +401,8 @@
       grid.appendChild(card);
     });
     nodes.push(grid);
+    const more = capCards(grid, LIST_CAP);
+    if (more) nodes.push(more);
     return nodes;
   }
 
@@ -396,6 +433,8 @@
       timeline.appendChild(card);
     });
     nodes.push(timeline);
+    const more = capCards(timeline, LIST_CAP);
+    if (more) nodes.push(more);
     return nodes;
   }
 
@@ -486,12 +525,22 @@
   }
 
   const tabs = $("tabs");
+  if (tabs && !(tabs.parentElement && tabs.parentElement.classList.contains("tabbar"))) {
+    const bar = el("div", "tabbar");
+    tabs.parentNode.insertBefore(bar, tabs);
+    bar.appendChild(tabs);
+  }
 
   function updateTabFade() {
     if (!tabs) return;
     const max = tabs.scrollWidth - tabs.clientWidth;
-    tabs.classList.toggle("fade-end", max > 4 && tabs.scrollLeft < max - 4);
-    tabs.classList.toggle("fade-start", tabs.scrollLeft > 4);
+    tabs.classList.toggle("fade-end", max > 2 && tabs.scrollLeft < max - 2);
+    tabs.classList.toggle("fade-start", tabs.scrollLeft > 2);
+  }
+
+  function scheduleTabFade() {
+    updateTabFade();
+    requestAnimationFrame(updateTabFade);
   }
 
   function scrollTabIntoView(btn) {
@@ -637,7 +686,10 @@
       const panel = $(id);
       if (panel) panel.replaceChildren.apply(panel, map[id]);
     });
-    requestAnimationFrame(refreshClamps);
+    requestAnimationFrame(() => {
+      refreshClamps();
+      updateTabFade();
+    });
   }
 
   function fail() {
@@ -662,5 +714,8 @@
     const main = $("main");
     if (main) new ResizeObserver(refreshClamps).observe(main);
   }
-  requestAnimationFrame(updateTabFade);
+  if (tabs && window.ResizeObserver) new ResizeObserver(updateTabFade).observe(tabs);
+  window.addEventListener("load", updateTabFade);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(updateTabFade);
+  scheduleTabFade();
 })();
