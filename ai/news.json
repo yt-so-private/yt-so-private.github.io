@@ -1,6 +1,55 @@
 {
-  "generatedAt": "2026-12-15T09:10:00+09:00",
+  "generatedAt": "2026-12-17T09:03:51+09:00",
   "items": [
+    {
+      "date": "2026-12-16",
+      "title": "Google DeepMind、サイバー防御向け「Gemini Titanium」を発表",
+      "summary": "12月16日。自動サイバー攻撃への防御向けの最前線モデル。承認パートナー向けの新枠「Fairwind Beacon」経由で、追加審査と強い統制が条件。Chromeでは従来比5倍の検証済み脆弱性を発見、Wizのペンテストでは15分で重大な経路を見つけた、と同社。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "source": "Google"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Replit、オープンソースのコーディングエージェントClineを買収",
+      "summary": "12月16日発表。Replitにとって過去最大の買収。Clineは1,500万ダウンロード超、VS Code・JetBrains・CLI・デスクトップで動き、モデルを選べる。Apache 2.0のオープンソースは継続する、と同社。オンプレ配置と企業向けを強める狙い。",
+      "url": "https://replit.com/news/replit-acquires-cline",
+      "source": "Replit"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "NVIDIA、判定特化のオープンモデル「Nemotron 3.5 Decision」を公開",
+      "summary": "12月15日。文章を書かず、決めた選択肢から選ぶ8Bの判定モデル。エージェントのツール選択や実行前の安全チェック向け。OpenMDW 1.1で重み公開。GoogleのGemini Decision 2と同じく、判定だけを返すモデルが増えている。",
+      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
+      "source": "NVIDIA"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Google、音楽生成「Lyria 4」を公開",
+      "summary": "12月15日。曲を区間ごとに組み立ててから音にするので、一部の区間や楽器だけ差し替えられる。自分の録音を軸にした曲作りや、歌声を保った歌詞の翻訳も。Flow Musicと開発者向けで、最長5分。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
+      "source": "Google"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Google、判定特化モデル「Gemini Decision 2」を公開",
+      "summary": "12月15日。文章を書かず、テキスト・画像・音声・動画・PDFと固定の質問を渡すと各選択肢の確率スコアを一度に返すタイプ。出力トークン課金なしで入力100万トークン0.10ドル（同社）。Gemini 1より高速とのこと。AI StudioとGemini for businessで提供。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "source": "Google"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Anthropic、フロンティアAI開発元に独立評価者を置く法整備を提案",
+      "summary": "12月15日公開の7原則。壊滅的リスクの強い証拠が出たら政府が動けるようにする法律を2027年に、という内容（Unite AI報道）。",
+      "url": "https://aienews.org/digest/2026-12-16/",
+      "source": "Unite AI（aienews.org経由）"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Gemini、Macでのコンピュータ操作機能を無料開放",
+      "summary": "MacのアプリとGeminiをつなぎ、画面操作（computer use）を無料ユーザーにも提供すると発表（Digital Trends／The Verge報道）。",
+      "url": "https://aienews.org/digest/2026-12-16/",
+      "source": "Digital Trends（aienews.org経由）"
+    },
     {
       "date": "2026-12-14",
       "title": "Viteの重大脆弱性、AIコーディングツールの認証情報を狙うバックドアに悪用",
@@ -21,41 +70,6 @@
       "summary": "自動化されたAI研究開発の壊滅的リスクを、もう「低い」と言い切れないと同社が評価を更新。ミスアラインメントのリスクは上がったが、評価自体は低いまま、とのこと。",
       "url": "https://www.anthropic.com/news/risk-report-updates",
       "source": "Anthropic"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Google、音声認識「Gemini Transcribe 1／Live 1」を公開",
-      "summary": "12月10日。Liveはリアルタイムの音声エージェントや電話向け、無印は最長8時間の長尺音声向け。カスタム用語を1,000件まで追加可能。Gemini API・AI Studio、YouTube自動字幕などで提供開始。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-      "source": "Google"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "Claude Duet、リサーチプレビューを終了",
-      "summary": "Anthropicが12月10日に更新を公開。先回りして動くエージェント機能がプレビューを卒業した（詳細は公式の更新情報）。",
-      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
-      "source": "Anthropic"
-    },
-    {
-      "date": "2026-12-10",
-      "title": "ゲッティ、Stable Diffusionを巡る英控訴審で敗訴",
-      "summary": "12月10日、ロンドンの控訴裁がStable Diffusionは著作権を侵害しないと判断。昨年の高等法院判決を支持した（TNW報道）。画像生成AIの学習をめぐる訴訟の一つの区切り。",
-      "url": "https://www.aienews.org/digest/2026-12-10/",
-      "source": "TNW（aienews.org経由）"
-    },
-    {
-      "date": "2026-12-09",
-      "title": "Google、Geminiエージェントを世界のビジネス向けに拡大",
-      "summary": "12月9日、Pichai氏が発表。Workspaceと外部クラウドのデータをつなぎ、繰り返しの調整作業を任せられる「minis」（プレビュー）を追加。管理者はClaude Opus 5.5／Sonnet 5.5を選べ、OpenAIモデルも来週プレビュー予定、と同社。",
-      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
-      "source": "Google"
-    },
-    {
-      "date": "2026-12-08",
-      "title": "Google、画像モデル「Nano Banana 3」を公開",
-      "summary": "公式は「いちばん精密な画像モデル」と説明。画像の一部だけを選んで直し、背景・物体・文字をレイヤーに分け、透明背景も出せる。多ターンの編集でも構図やキャラクターを保つ、という。Geminiアプリ、Google検索、API、AI Studioなどに展開。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-      "source": "Google"
     }
   ],
   "lineups": [
@@ -142,6 +156,11 @@
     {
       "vendor": "Google",
       "models": [
+        {
+          "name": "Gemini Titanium（限定提供）",
+          "role": "flagship",
+          "note": "2026-12-16 Google公式。サイバー防御向けの最前線モデル。新設のFairwind Beacon枠で、追加審査を通った承認パートナーのみ。"
+        },
         {
           "name": "Gemini 4 Carbon（限定提供）",
           "role": "flagship",
@@ -321,6 +340,11 @@
           "name": "Nemotron 3.5 Bolt 74B-A9B",
           "role": "open",
           "note": "2026-10-15 公式。約24GBのローカル向けMoE。llama.cpp／Ollama／LM Studio／Unsloth／vLLM対応。RTX PC・DGX Spark・RTX PROなどで動く。4GBのBolt E4Bは10/23予定。"
+        },
+        {
+          "name": "Nemotron 3.5 Decision",
+          "role": "open",
+          "note": "2026-12-15 公式。8Bの判定特化オープンモデル。文章を書かず、決めた選択肢から選ぶ。OpenMDW 1.1。"
         }
       ]
     },
@@ -414,7 +438,7 @@
     {
       "name": "Cline",
       "kind": "VS Code 拡張（OSS）",
-      "note": "自分のキーを持っていくオープンなエージェント拡張。Plan / Act の切り分け。OpenRouter やローカル経由でモデルを差し替えやすい。"
+      "note": "自分のキーを持っていくオープンなエージェント拡張。Plan / Act の切り分け。OpenRouter やローカル経由でモデルを差し替えやすい。2026-12-16にReplitが買収を発表。Apache 2.0のOSSは継続、と同社。"
     },
     {
       "name": "Aider",
