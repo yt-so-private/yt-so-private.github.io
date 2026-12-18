@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-17T09:03:51+09:00",
+  "generatedAt": "2026-12-18T09:04:09+09:00",
   "items": [
+    {
+      "date": "2026-12-17",
+      "title": "Mistral、オープンウェイトの「Mistral 5 Nano」「Mistral 5 Flash」を公開",
+      "summary": "12月17日。NVIDIAと共同で事前学習したMoEモデル2本。Nanoは総95B（アクティブ6.7B）で大量・低コスト処理向け、Flashは総422B（アクティブ24B）でエージェント・コーディング向け。どちらも100万トークン文脈で、パブリックプレビュー。TechCrunchによると、FlashはDeepSeekの最新モデル並みと同社。",
+      "url": "https://docs.mistral.ai/models/mistral-5-flash",
+      "source": "Mistral（公式docs・TechCrunch）"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Meta、エージェントに声を付ける音声対話モデル「Muse Realtime Voice」を公開",
+      "summary": "12月17日。Meta Model APIで提供する音声から音声へのモデル。会話は担当し、検索や推論、操作が要る依頼は既存のエージェントやMuseの推論モデルに裏で任せる。200超の声、11言語。料金は接続1分あたり0.02ドル＋委任先の推論トークン。",
+      "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
+      "source": "Meta"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Anthropic、Claudeが挙げた生物学の仮説集「Claude Conjectures」を公開、検証に最大1億ドル",
+      "summary": "12月17日。公開ゲノムデータをClaudeエージェントに分析させ、人が選んだ数百件の「予想」をカタログ化。科学者が検証できるよう最大1億ドルを出す。AI側が研究の優先順位を決めることへの懸念も報じられている（WIRED）。",
+      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
+      "source": "WIRED"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Meta、「Muse Video 2」「Muse Image 2」を公開",
+      "summary": "12月16日（米国時間）。Video 2は音付きで最長30秒の動画を作り、複数シーンをつないで長い話にも。Image 2は画像の生成・編集を強化。公開時点でArenaの動画3部門で首位、との報道。Museアプリのほか、Meta Model APIとMuse Codeで使える。",
+      "url": "https://aistify.com/meta-muse-video-2-image-2/",
+      "source": "AIstify（The Neuronでも報道）"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Google、「Gemini Live 1」「Gemini Live Duplex 1」を公開",
+      "summary": "12月16日。Live 1は70以上の言語に対応する音声エージェント向け。Duplex 1は見る・聞く・話すを同時にこなす全二重モデルで、話し途中の割り込みにも対応（主に英語向けに最適化）。AI Studioなどで試せる。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "source": "Google"
+    },
     {
       "date": "2026-12-16",
       "title": "Google DeepMind、サイバー防御向け「Gemini Titanium」を発表",
@@ -35,41 +70,6 @@
       "summary": "12月15日。文章を書かず、テキスト・画像・音声・動画・PDFと固定の質問を渡すと各選択肢の確率スコアを一度に返すタイプ。出力トークン課金なしで入力100万トークン0.10ドル（同社）。Gemini 1より高速とのこと。AI StudioとGemini for businessで提供。",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
       "source": "Google"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Anthropic、フロンティアAI開発元に独立評価者を置く法整備を提案",
-      "summary": "12月15日公開の7原則。壊滅的リスクの強い証拠が出たら政府が動けるようにする法律を2027年に、という内容（Unite AI報道）。",
-      "url": "https://aienews.org/digest/2026-12-16/",
-      "source": "Unite AI（aienews.org経由）"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Gemini、Macでのコンピュータ操作機能を無料開放",
-      "summary": "MacのアプリとGeminiをつなぎ、画面操作（computer use）を無料ユーザーにも提供すると発表（Digital Trends／The Verge報道）。",
-      "url": "https://aienews.org/digest/2026-12-16/",
-      "source": "Digital Trends（aienews.org経由）"
-    },
-    {
-      "date": "2026-12-14",
-      "title": "Viteの重大脆弱性、AIコーディングツールの認証情報を狙うバックドアに悪用",
-      "summary": "開発サーバーをネットワーク公開（--host等）している場合、8.3.7／8.2.5／8.1.7／7.3.8／6.4.6へ更新を。Claude Code・Codex・Gemini CLIなどの認証情報を盗む手口が報告され、米CISAの対応期限は12月14日（AI Briefing報道）。更新後は鍵のローテーションも。",
-      "url": "https://aibriefing.io/brief/2026-12-14/",
-      "source": "AI Briefing"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "OpenAI、新旗艦「GPT-6.3 Astra」を公開",
-      "summary": "12月11日発表。コーディングやプロの仕事向けで、音声・動画を直接理解でき、1日以上同じ作業を続ける「persistent mode」も追加。公式はTerminal-Bench 4.1で自社比較の他モデルを上回ると説明（ベンダー数字）。ChatGPT Plus/Pro/Businessの利用枠は6.2比で3倍、APIは速度25%向上、と同社。",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "source": "OpenAI"
-    },
-    {
-      "date": "2026-12-11",
-      "title": "Anthropic、AI研究開発の壊滅リスク評価を「不確実」に変更",
-      "summary": "自動化されたAI研究開発の壊滅的リスクを、もう「低い」と言い切れないと同社が評価を更新。ミスアラインメントのリスクは上がったが、評価自体は低いまま、とのこと。",
-      "url": "https://www.anthropic.com/news/risk-report-updates",
-      "source": "Anthropic"
     }
   ],
   "lineups": [
@@ -286,6 +286,16 @@
     {
       "vendor": "Mistral",
       "models": [
+        {
+          "name": "Mistral 5 Flash（プレビュー）",
+          "role": "open",
+          "note": "2026-12-17 公式。NVIDIAと共同で事前学習したオープンウェイトMoE。総422B・アクティブ24B、100万トークン文脈。エージェント・コーディング向け。ライセンスは Mistral Ecosystem Open Weight License。"
+        },
+        {
+          "name": "Mistral 5 Nano（プレビュー）",
+          "role": "open",
+          "note": "2026-12-17 公式。オープンウェイトMoE。総95B・アクティブ6.7B、100万トークン文脈。大量・低遅延・低コスト処理向け。TechCrunchによるとH100 1枚で動くと同社。"
+        },
         {
           "name": "Mistral Large 4（プレビュー）",
           "role": "flagship",
