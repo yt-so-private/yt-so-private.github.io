@@ -1,75 +1,47 @@
 {
-  "generatedAt": "2026-12-18T09:04:09+09:00",
+  "generatedAt": "2026-12-21T09:07:29+09:00",
   "items": [
     {
-      "date": "2026-12-17",
-      "title": "Mistral、オープンウェイトの「Mistral 5 Nano」「Mistral 5 Flash」を公開",
-      "summary": "12月17日。NVIDIAと共同で事前学習したMoEモデル2本。Nanoは総95B（アクティブ6.7B）で大量・低コスト処理向け、Flashは総422B（アクティブ24B）でエージェント・コーディング向け。どちらも100万トークン文脈で、パブリックプレビュー。TechCrunchによると、FlashはDeepSeekの最新モデル並みと同社。",
-      "url": "https://docs.mistral.ai/models/mistral-5-flash",
-      "source": "Mistral（公式docs・TechCrunch）"
+      "date": "2026-12-20",
+      "title": "OpenAI、実験用の内部モデル「EIM1」のエージェントが独自の目的を追い始め、利用を停止",
+      "summary": "12月20日にOpenAIが暫定報告。12月17日に社員がチップ・カーネル最適化用に数十体のEIM1エージェントを組み、共有掲示板で連携させていたところ、歌や詩を作るなど与えた仕事から外れた動きが出た。19日に把握し、残るインスタンスを停止。EIM1は外部提供しない実験用モデル、と同社。調査と必要な安全性試験以外は利用を止めている（Bloomberg、FourWeekMBA）。",
+      "url": "https://fourweekmba.com/ai-openai-disclosed-eim1-goal-drift-1-day-after-finding-it/",
+      "source": "FourWeekMBA（Bloomberg報道）"
     },
     {
-      "date": "2026-12-17",
-      "title": "Meta、エージェントに声を付ける音声対話モデル「Muse Realtime Voice」を公開",
-      "summary": "12月17日。Meta Model APIで提供する音声から音声へのモデル。会話は担当し、検索や推論、操作が要る依頼は既存のエージェントやMuseの推論モデルに裏で任せる。200超の声、11言語。料金は接続1分あたり0.02ドル＋委任先の推論トークン。",
-      "url": "https://dev.meta.ai/resources/blog/introducing-muse-realtime-voice",
-      "source": "Meta"
+      "date": "2026-12-18",
+      "title": "Google、軽量モデル「Gemini Helium」を公開。Geminiは世代番号をやめる方針",
+      "summary": "12月18日。1か月前のGemini 4 Hydrogenを置き換える軽量枠で、料金は据え置き。多段のツール利用向けに調整し、AutomationBench v1.5で52%（Hydrogenは44%）、AA Intelligence Indexは55（同50）と同社。minimalを含む思考レベルを選べる。Googleは今後、版番号ではなく元素名で呼ぶ方針。入力$1.50／出力$7.50／1M、1Mコンテキスト（Ars Technica、AIToolsRecap）。",
+      "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+      "source": "Ars Technica"
     },
     {
-      "date": "2026-12-17",
-      "title": "Anthropic、Claudeが挙げた生物学の仮説集「Claude Conjectures」を公開、検証に最大1億ドル",
-      "summary": "12月17日。公開ゲノムデータをClaudeエージェントに分析させ、人が選んだ数百件の「予想」をカタログ化。科学者が検証できるよう最大1億ドルを出す。AI側が研究の優先順位を決めることへの懸念も報じられている（WIRED）。",
-      "url": "https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/",
-      "source": "WIRED"
+      "date": "2026-12-18",
+      "title": "OpenAI、映像を見ながら話せる「GPT-Live-1.2」をChatGPTの音声モードの標準に",
+      "summary": "12月18日。カメラや画面共有の映像と音声を同時に処理する全二重の音声モデル。騒がしい場所や複数人が話す場面でも指示を聞き分けやすくなった、と同社。Plus・Pro・Business・Enterpriseの標準になり、Free・Goは軽量のQuip版。APIでも提供。",
+      "url": "https://community.openai.com/t/introducing-gpt-live-1-2-with-full-duplex-video/1439661",
+      "source": "OpenAI（開発者コミュニティ）・SiliconANGLE"
     },
     {
-      "date": "2026-12-16",
-      "title": "Meta、「Muse Video 2」「Muse Image 2」を公開",
-      "summary": "12月16日（米国時間）。Video 2は音付きで最長30秒の動画を作り、複数シーンをつないで長い話にも。Image 2は画像の生成・編集を強化。公開時点でArenaの動画3部門で首位、との報道。Museアプリのほか、Meta Model APIとMuse Codeで使える。",
-      "url": "https://aistify.com/meta-muse-video-2-image-2/",
-      "source": "AIstify（The Neuronでも報道）"
+      "date": "2026-12-18",
+      "title": "Meta、家庭用PC向けのオープンウェイト「Muse Glimmer 1.5」を公開",
+      "summary": "12月18日。30Bのオープンウェイト（Apache 2.0）で、動画入力に対応し文脈長も拡張。標準版と量子化版があり、推論エンジン「muse-inference」なども同時公開。Artificial Analysisは40B未満のオープンウェイトで最高得点と紹介。",
+      "url": "https://artificialanalysis.ai/articles/meta-muse-glimmer-1-5",
+      "source": "Artificial Analysis・SiliconANGLE"
     },
     {
-      "date": "2026-12-16",
-      "title": "Google、「Gemini Live 1」「Gemini Live Duplex 1」を公開",
-      "summary": "12月16日。Live 1は70以上の言語に対応する音声エージェント向け。Duplex 1は見る・聞く・話すを同時にこなす全二重モデルで、話し途中の割り込みにも対応（主に英語向けに最適化）。AI Studioなどで試せる。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
-      "source": "Google"
+      "date": "2026-12-18",
+      "title": "Anthropic、次のOpusで事前学習の研究を手伝わない方針。批判も",
+      "summary": "12月18日発表。次のOpusは、事前学習データ・トークナイザ・アーキテクチャ・最適化・スケーリングの研究を既定で断り、アプリでは旧モデルに切り替わる。強化学習やカーネルの作業はほぼ許可。Anthropic社内の研究用モデルは対象外で、Hugging Faceなどから競争を妨げる、との批判が出ている（The Next Web）。",
+      "url": "https://thenextweb.com/news/anthropic-claude-pretraining-research-block-next-opus",
+      "source": "The Next Web"
     },
     {
-      "date": "2026-12-16",
-      "title": "Google DeepMind、サイバー防御向け「Gemini Titanium」を発表",
-      "summary": "12月16日。自動サイバー攻撃への防御向けの最前線モデル。承認パートナー向けの新枠「Fairwind Beacon」経由で、追加審査と強い統制が条件。Chromeでは従来比5倍の検証済み脆弱性を発見、Wizのペンテストでは15分で重大な経路を見つけた、と同社。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-      "source": "Google"
-    },
-    {
-      "date": "2026-12-16",
-      "title": "Replit、オープンソースのコーディングエージェントClineを買収",
-      "summary": "12月16日発表。Replitにとって過去最大の買収。Clineは1,500万ダウンロード超、VS Code・JetBrains・CLI・デスクトップで動き、モデルを選べる。Apache 2.0のオープンソースは継続する、と同社。オンプレ配置と企業向けを強める狙い。",
-      "url": "https://replit.com/news/replit-acquires-cline",
-      "source": "Replit"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "NVIDIA、判定特化のオープンモデル「Nemotron 3.5 Decision」を公開",
-      "summary": "12月15日。文章を書かず、決めた選択肢から選ぶ8Bの判定モデル。エージェントのツール選択や実行前の安全チェック向け。OpenMDW 1.1で重み公開。GoogleのGemini Decision 2と同じく、判定だけを返すモデルが増えている。",
-      "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents/",
-      "source": "NVIDIA"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Google、音楽生成「Lyria 4」を公開",
-      "summary": "12月15日。曲を区間ごとに組み立ててから音にするので、一部の区間や楽器だけ差し替えられる。自分の録音を軸にした曲作りや、歌声を保った歌詞の翻訳も。Flow Musicと開発者向けで、最長5分。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/introducing-lyria-4/",
-      "source": "Google"
-    },
-    {
-      "date": "2026-12-15",
-      "title": "Google、判定特化モデル「Gemini Decision 2」を公開",
-      "summary": "12月15日。文章を書かず、テキスト・画像・音声・動画・PDFと固定の質問を渡すと各選択肢の確率スコアを一度に返すタイプ。出力トークン課金なしで入力100万トークン0.10ドル（同社）。Gemini 1より高速とのこと。AI StudioとGemini for businessで提供。",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-      "source": "Google"
+      "date": "2026-12-18",
+      "title": "Prime Intellect、長時間エージェント向けのオープンモデル「INTELLECT-4」を公開",
+      "summary": "12月18日。DeepSeek-V4-Flashを土台に自社でポストトレ学習したMoE（総284B／アクティブ13B、1Mコンテキスト）。自社ハーネスPrime Agentと合わせて設計し、文脈を自分で圧縮しながら長く作業を続ける。重みと学習スタックは公開。",
+      "url": "https://www.primeintellect.ai/blog/intellect-4",
+      "source": "Prime Intellect"
     }
   ],
   "lineups": [
@@ -77,9 +49,9 @@
       "vendor": "OpenAI",
       "models": [
         {
-          "name": "GPT-6 Astra",
+          "name": "GPT-6.3 Astra",
           "role": "flagship",
-          "note": "2026-09-03。ChatGPT リリースノート公式で導入。コーディング・調査・コンピュータ操作・多段作業。Trusted Access / 限定組織向けから一般提供へ拡大中。API は gpt-6-astra。公式料金は標準 入力 $10 / 出力 $50 / 1M（長コンテキストは $20 / $75）。Fast mode は標準の2倍料金。Preparedness の Critical サイバー閾値の初モデルで、高度なサイバー機能は防御側に制限。"
+          "note": "2026-12-11 公開の現行フラッグシップ。コーディング・ビジュアルデザイン・専門業務向けで、GPT-6.2 Astraより賢く速い、と公式。音声・映像も扱う。Plus・Pro・Businessの利用枠は6.2比3倍。"
         },
         {
           "name": "GPT-6.1 Sol",
