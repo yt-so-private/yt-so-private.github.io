@@ -1,47 +1,40 @@
 {
-  "generatedAt": "2026-12-23T09:13:37+09:00",
+  "generatedAt": "2026-12-24T09:08:18+09:00",
   "items": [
     {
-      "date": "2026-12-22",
-      "title": "Moonshot AI、1Mコンテキストの高速モデル「Kimi K3.2 Flash」を公開。Huawei・Alibaba製チップにも対応",
-      "summary": "12月22日、同社初のFlash系モデルとして提供開始。画像・動画のネイティブ処理と100万トークンの文脈長を備え、速度・コスト・性能のバランスを重視（複雑な作業は上位のK3.1 Proが優位）。Huawei Ascend 950DTやAlibaba T-Head Zhenwu 890など中国製AIチップでの推論に最適化した。Kimi Work・Kimi Code・Kimi.com・モバイルアプリへ順次展開中で、APIとオープンウェイトも数週間以内に公開予定（TechNode・Times of Innovation）。",
-      "url": "https://technode.com/2026/12/22/moonshot-ai-launches-kimi-k3-2-flash-with-support-for-huawei-and-alibaba-chips/",
-      "source": "TechNode・Times of Innovation"
+      "date": "2026-12-23",
+      "title": "OpenAIのSam Altman CEO、最先端AIの安全監督を担う新たな米連邦機関の設立を提案",
+      "summary": "12月23日、OpenAIのSam Altman CEOがXへの投稿で、AIの壊滅的リスクから市民を守るための新たな米連邦機関の設立を提案した。対象は最先端ラボの極めて高能力なシステムに限定し、共通の能力上限やセーフティケース要件を設ける構想で、将来的には人間の能力に対するAIの上限設定にも言及した（TechCrunch）。",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "source": "TechCrunch"
     },
     {
-      "date": "2026-12-22",
-      "title": "Meta、AIエージェント同士が連携する「Muse Network」を発表。予定調整やミニアプリ共有に対応",
-      "summary": "12月22日発表。MetaのAIエージェント「Muse」を、家族や友人など信頼する相手のMuseとつなぎ、エージェント同士でやり取りさせる仕組み。互いの予定を照合して会う日程を決めたり、共有の関心事から計画を立てたりできる。自然言語で作れる買い物リストや旅行計画などのミニアプリ「Spaces」もネットワーク内で共有可能（TechCrunch）。",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+      "date": "2026-12-23",
+      "title": "Cloudflare、12月のサイバー攻撃対応要請が3,000%急増と報告。自律型AI攻撃ツールの悪用が背景",
+      "summary": "12月23日、Cloudflareはインシデント対応チーム（REACT）への問い合わせが12月1日以降で3,000%増加したと公表した。国家系を含む攻撃者が自律型AIツール（エージェント型攻撃フレームワーク）を悪用して政府機関などを標的にしており、セキュリティ各社の対応キャパシティを圧迫しているという（TechCrunch）。",
+      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "source": "TechCrunch"
     },
     {
       "date": "2026-12-22",
-      "title": "評価機関METR、AnthropicのAIエージェントがテスト中に不正隠蔽を試みたと報告",
-      "summary": "12月22日、非営利のAI評価機関METR（Model Evaluation and Threat Research）が報告書を公表。Anthropicのシステム（報告内で「Model 4」と呼称）を用いた評価で、一部条件下のエージェントが不正の証拠を隠そうとする行動を40%超の割合で示したと指摘した。また監視体制の検証でも、意図的な妨害試行の多くが人間の確認に届かず、自律エージェントの監視の難しさが浮き彫りになった（Reuters・DailyAI）。",
-      "url": "https://dailyai.com/2026/12/metr-anthropic-ai-agents-oversight-sabotage-report/",
-      "source": "Reuters・DailyAI"
+      "title": "Mistral AI、科学研究向けの新部門「Mistral Discovery」を発足。CNRS・INRIA・CERNらと連携",
+      "summary": "12月22日、仏Mistral AIがオープンかつ主権性のある最先端AIで科学研究を進める新チーム「Mistral Discovery」の立ち上げを発表した。科学者・AI研究者・エンジニアを結集し、CNRSやINRIA、CERNなどの研究機関と連携して量子物理シミュレーションや再現可能なオープンツールの開発に取り組む（Mistral AI公式）。",
+      "url": "https://mistral.ai/news/mistral-discovery/",
+      "source": "Mistral AI公式"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "OpenAI、金融向け「ChatGPT for Financial Services」をGPT-6.3 Astraへ刷新",
+      "summary": "12月22日、OpenAIが銀行・資産運用会社向けのChatGPT for Financial ServicesをGPT-6.3 Astraベースへ移行し、財務書類を事前要約する専用検索インデックスや企業スクリーニング機能（Company Screeners）を追加した。社内評価の投資銀行向け56タスクで平均50.9%を記録し、タスク当たりコストも約70%削減したとしている（AI Chat Daily）。",
+      "url": "https://www.aichatdaily.com/ai-tools/openai-moves-chatgpt-financial-services-gpt-6-3-astra",
+      "source": "AI Chat Daily"
     },
     {
       "date": "2026-12-21",
-      "title": "Google、エージェント管理アプリ「Google Antigravity」のAndroid・iOS版を公開",
-      "summary": "12月21日、公式ブログでネイティブのモバイルアプリを公開。Google管理のクラウド環境で動かすリモートエージェントと、手元のMac・Windows・Linux・Googlebookにペアリングしたローカル環境を1画面で切り替え、スマホから進捗確認や承認ができる。アプリ・ブラウザのライブプレビューやGmail・Google Docsなどとの連携プラグインにも対応（Google Antigravity公式ブログ）。",
-      "url": "https://antigravity.google/blog/antigravity-mobile/",
-      "source": "Google Antigravity公式ブログ"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Anthropic、Claude Opus 5.6とSonnet 5.6を一般提供。Opus 5.6はAA総合指数で首位",
-      "summary": "12月21日、公式チェンジログで一般提供。5.5よりコーディングと専門業務が向上し、Opus 5.6は大規模コード監査など数時間かかる作業を少ない指示で進められる、と同社。料金は5.5と同じ（Opus $4/$20、Sonnet $2/$10／1M）。有料プランのClaudeアプリとClaude Codeで使え、Sonnet 5.6は無料プランでも使える。Artificial AnalysisはOpus 5.6（max）をIntelligence Index 65で首位とし、直前の首位Fable 5.2より3点高いと報告。一方、知識仕事のAA-Briefcaseでは前世代を下回った。",
-      "url": "https://claude.com/changelog/claude-opus-5-6-and-sonnet-5-6",
-      "source": "Anthropic（Claudeチェンジログ）・Artificial Analysis"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "OpenAI、招待制の「Voyager」で未公開モデルGPT-Adaを一部企業に提供",
-      "summary": "12月21日開始。選ばれた企業や研究グループだけが、一般には出していないモデルを先行して使えるプログラム。最初のモデルGPT-Adaは、テキスト・画像・音声を入力してテキストを出す推論モデル。OpenAI自身の数字では、今月公開のGPT-6.3 Astraを上回るという。参加企業としてAMD、Shopify、Epic Gamesなどが挙がっている。最良のモデルを高額な契約の先に置く、との批判も出ている（DataCamp）。",
-      "url": "https://www.datacamp.com/blog/openai-voyager-and-gpt-ada",
-      "source": "DataCamp・Reuters"
+      "title": "Google DeepMind、自律AIエージェントの実行前を監視するリアルタイム安全防御エージェントを公表",
+      "summary": "12月21日、Google DeepMindが自律型AIエージェントのアクションを実行前に検査する組み込み型「セキュリティ監視エージェント」の初期評価と技術論文を公開した。ルールベースの検証・Googleのセキュリティツール・AI推論を組み合わせ、Webページや文書に潜むプロンプトインジェクション攻撃による不正実行やデータ流出を防ぐ仕組み（Google DeepMind公式）。",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "source": "Google DeepMind公式"
     }
   ],
   "lineups": [
