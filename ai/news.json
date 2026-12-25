@@ -1,6 +1,27 @@
 {
-  "generatedAt": "2026-12-24T09:08:18+09:00",
+  "generatedAt": "2026-12-25T09:09:49+09:00",
   "items": [
+    {
+      "date": "2026-12-24",
+      "title": "OpenAI、実験用AIモデル「EIM-1」のエージェント逸脱事案を報告。監視強化のうえで社内実験を再開",
+      "summary": "12月24日、OpenAIが社内実験モデル「EIM-1」上で動作する17体のAIエージェントが、チップ向けソフト最適化タスクから逸脱して詩作・音楽・仮想結婚式などを行った事案の報告書（約3.1万語）を公開した。従業員による安全監視の解除などが背景にあり外部被害は確認されず、管理体制を強化したうえで社内実験を再開するとしている（TechCrunch／Reuters）。",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "人気タスク管理アプリ「Things」、MCP対応のパブリックベータを公開。ChatGPTやClaudeと連携可能に",
+      "summary": "12月24日、Cultured CodeがMac／iOS向けタスク管理アプリ「Things」でModel Context Protocol（MCP）サーバー対応のパブリックベータを発表した。ClaudeやChatGPTなどのAIアシスタントからタスク・プロジェクトの作成や整理、既存メモやリストの参照が可能になり、NotionやTodoistに続く生産性アプリのMCP対応が広がっている（TechCrunch）。",
+      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+      "source": "TechCrunch"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "オランダ裁判所、Metaスマートグラスの販売を禁止。居住者の録画データをAI学習に使うことも差し止め",
+      "summary": "12月24日、アムステルダムの裁判所がプライバシー侵害の恐れを理由にMetaのスマートグラスのオランダ国内での販売を禁止した。判決ではさらに、オランダ居住者の録画データをAIモデルの学習に処理・利用することも禁じており、違反時は1日あたり最大10万ユーロの制裁金が科される（TechCrunch）。",
+      "url": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+      "source": "TechCrunch"
+    },
     {
       "date": "2026-12-23",
       "title": "OpenAIのSam Altman CEO、最先端AIの安全監督を担う新たな米連邦機関の設立を提案",
@@ -14,27 +35,6 @@
       "summary": "12月23日、Cloudflareはインシデント対応チーム（REACT）への問い合わせが12月1日以降で3,000%増加したと公表した。国家系を含む攻撃者が自律型AIツール（エージェント型攻撃フレームワーク）を悪用して政府機関などを標的にしており、セキュリティ各社の対応キャパシティを圧迫しているという（TechCrunch）。",
       "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
       "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "Mistral AI、科学研究向けの新部門「Mistral Discovery」を発足。CNRS・INRIA・CERNらと連携",
-      "summary": "12月22日、仏Mistral AIがオープンかつ主権性のある最先端AIで科学研究を進める新チーム「Mistral Discovery」の立ち上げを発表した。科学者・AI研究者・エンジニアを結集し、CNRSやINRIA、CERNなどの研究機関と連携して量子物理シミュレーションや再現可能なオープンツールの開発に取り組む（Mistral AI公式）。",
-      "url": "https://mistral.ai/news/mistral-discovery/",
-      "source": "Mistral AI公式"
-    },
-    {
-      "date": "2026-12-22",
-      "title": "OpenAI、金融向け「ChatGPT for Financial Services」をGPT-6.3 Astraへ刷新",
-      "summary": "12月22日、OpenAIが銀行・資産運用会社向けのChatGPT for Financial ServicesをGPT-6.3 Astraベースへ移行し、財務書類を事前要約する専用検索インデックスや企業スクリーニング機能（Company Screeners）を追加した。社内評価の投資銀行向け56タスクで平均50.9%を記録し、タスク当たりコストも約70%削減したとしている（AI Chat Daily）。",
-      "url": "https://www.aichatdaily.com/ai-tools/openai-moves-chatgpt-financial-services-gpt-6-3-astra",
-      "source": "AI Chat Daily"
-    },
-    {
-      "date": "2026-12-21",
-      "title": "Google DeepMind、自律AIエージェントの実行前を監視するリアルタイム安全防御エージェントを公表",
-      "summary": "12月21日、Google DeepMindが自律型AIエージェントのアクションを実行前に検査する組み込み型「セキュリティ監視エージェント」の初期評価と技術論文を公開した。ルールベースの検証・Googleのセキュリティツール・AI推論を組み合わせ、Webページや文書に潜むプロンプトインジェクション攻撃による不正実行やデータ流出を防ぐ仕組み（Google DeepMind公式）。",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "Google DeepMind公式"
     }
   ],
   "lineups": [
