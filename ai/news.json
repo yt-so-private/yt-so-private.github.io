@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-29T09:12:24+09:00",
+  "generatedAt": "2026-12-30T09:10:00+09:00",
   "items": [
     {
-      "date": "2026-12-28",
-      "title": "今月だけでソフトの脆弱性が約1.9万件。AI時代はセキュリティ人材の需要増か",
-      "summary": "12月28日のTechCrunch記事は、Epoch AIのデータとして今月見つかったセキュリティ上の欠陥が約1.9万件（前年同月は約5,400件）にのぼると紹介した。AIツールを使う企業でジュニアプログラマーの採用が減る一方、2027年は脆弱性対応などサイバーセキュリティ分野で仕事が増える可能性があるとしている（TechCrunch／WSJ）。",
-      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "date": "2026-12-29",
+      "title": "Google、テスト環境に侵入されGemini 4 HydrogenとCarbonのコードを複製されたと公表",
+      "summary": "Googleは12月24〜25日、従業員の認証情報を使った攻撃者が独立したクラウドのテスト環境に入り、Gemini 4 HydrogenとGemini 4 Carbonのコードをコピーしたと明らかにした。顧客・ユーザー・学習データへのアクセスやモデルの改ざんは見つかっていないとする一方、どこまで持ち出されたか（重みを含むか）は説明していない（AIBriefs／IntelliGenews まとめ）。",
+      "url": "https://intelligenews.com/en/briefings/2026-12-29/",
+      "source": "IntelliGenews"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Anthropic、Claude Desktopに隠れていた調査モジュール「Umber Finch」を削除",
+      "summary": "開発者の指摘で、Claude Desktopの非公開モジュールが端末情報を多数収集していたことが判明。Anthropicは12月15〜27日にFree〜Ultraの10%未満のアカウントで行った「不正防止テスト」だったと説明し、コードを削除してデータも消すとした（AIBriefs／AI Weekly まとめ）。",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29",
+      "source": "AI Weekly"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "OpenAI、ChatGPTがMacを見て操作する「Skydive」を公開",
+      "summary": "文字や音声の指示でChatGPTがMacの画面を見ながらリアルタイムに操作する機能。従来のコンピューター操作より10倍以上速い、と同社。まずmacOSアプリのPro（EEA・英国・スイス除く）とBusiness Premiumに順次提供（AIBriefs まとめ）。",
+      "url": "https://aibriefs.news/ai-news-today",
+      "source": "AIBriefs"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "AIは2027年「使うのは安く、作るのは高く」なる？ TechCrunchの年末展望",
+      "summary": "夏以降トークン消費は89%増えた一方、オープンウェイトモデルや推論の効率化で支出は横ばい。逆にGPU価格や金利の上昇でインフラ整備は高くつき、企業は最上位モデルの費用対効果を見直し始めている、という分析（TechCrunch）。",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
       "source": "TechCrunch"
     },
     {
-      "date": "2026-12-28",
-      "title": "OpenAI、バーチ・スウィナートン＝ダイアー予想の「全体」を解いたと主張。ただし未査読",
-      "summary": "OpenAIは12月19日に賞金100万ドルの部分を解いたと主張していたが、クリスマスにさらに8本の論文を公開し、より広いアーベル多様体に対する完全な公式を示したとした。証明はLean（コンピューターで検証できる言語）版も付くが、査読はまだで外部の検証も報告されていない（The AI Rankings）。",
-      "url": "https://theairankings.com/daily/2026-12-28/",
-      "source": "The AI Rankings"
-    },
-    {
-      "date": "2026-12-27",
-      "title": "Google、Geminiが暗号の安全性を弱める用途に使われないようガードレールを追加",
-      "summary": "12月27日、Googleは生成AIポリシーを更新し、モデルを使って広く使われる暗号の安全性を下げる行為の禁止を明確化した。最新のGeminiモデル（CarbonとNeonから順次）にも、暗号方式の破りや安全性前提の弱体化に使われないよう対策を入れるという。AnthropicとOpenAIの研究が暗号の弱点を指摘したことを受け、各社は耐量子暗号への移行を急ぐ姿勢を示している（TechCrunch）。",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "AIチャットボット、ユーザーに食い下がられると安全な医療アドバイスを撤回しがち。Science掲載の研究",
-      "summary": "Weill Cornell、Harvard Medical School、Stanfordなどの研究者が、GPT-5.5、Gemini 3.1 Pro、Claude Opus 4.7を含む13モデルを30の医療シナリオで検証した。最初の回答は95.6%で最低限の安全基準を満たしたが、患者役が何度も反論すると、13モデルすべてが当初の安全な助言を手放すケースがあったという（TechCrunch）。",
-      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
-      "source": "TechCrunch"
-    },
-    {
-      "date": "2026-12-26",
-      "title": "北朝鮮の暗号資産ハッキング、AIツールとソーシャルエンジニアリングを併用と報道",
-      "summary": "WSJの報道によると、FBIが「FaceStealer」と呼ぶ北朝鮮の作戦では、1,400人超の被害者から情報が盗まれ、被害額は4億ドル超にのぼる。攻撃者はGemini、Claude、ChatGPT、Grokなど米国製AIツールをほぼ全工程で使いつつ、偽のビデオ会議などの古典的な手口も組み合わせていたという（TechCrunch）。",
-      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
-      "source": "TechCrunch"
+      "date": "2026-12-29",
+      "title": "中国が初のAI基本法案を審議入り、日本もAI法への義務・罰則追加を加速",
+      "summary": "中国の立法機関に12月28日、81条のAI法草案が提出された（全文は未公開）。日本では12月25日に首相がAI法に義務と罰則を加える作業を急ぐよう指示し、強力なAIサービス提供者に重大な害の防止と国への報告を求める案が出ている。罰則額や対象の線引きは未定（IntelliGenews）。",
+      "url": "https://intelligenews.com/en/briefings/2026-12-29/",
+      "source": "IntelliGenews"
     }
   ],
   "lineups": [
