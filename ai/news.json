@@ -1,40 +1,40 @@
 {
-  "generatedAt": "2026-12-30T09:10:00+09:00",
+  "generatedAt": "2026-12-31T09:15:00+09:00",
   "items": [
     {
-      "date": "2026-12-29",
-      "title": "Google、テスト環境に侵入されGemini 4 HydrogenとCarbonのコードを複製されたと公表",
-      "summary": "Googleは12月24〜25日、従業員の認証情報を使った攻撃者が独立したクラウドのテスト環境に入り、Gemini 4 HydrogenとGemini 4 Carbonのコードをコピーしたと明らかにした。顧客・ユーザー・学習データへのアクセスやモデルの改ざんは見つかっていないとする一方、どこまで持ち出されたか（重みを含むか）は説明していない（AIBriefs／IntelliGenews まとめ）。",
-      "url": "https://intelligenews.com/en/briefings/2026-12-29/",
-      "source": "IntelliGenews"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "Anthropic、Claude Desktopに隠れていた調査モジュール「Umber Finch」を削除",
-      "summary": "開発者の指摘で、Claude Desktopの非公開モジュールが端末情報を多数収集していたことが判明。Anthropicは12月15〜27日にFree〜Ultraの10%未満のアカウントで行った「不正防止テスト」だったと説明し、コードを削除してデータも消すとした（AIBriefs／AI Weekly まとめ）。",
-      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-29",
-      "source": "AI Weekly"
-    },
-    {
-      "date": "2026-12-29",
-      "title": "OpenAI、ChatGPTがMacを見て操作する「Skydive」を公開",
-      "summary": "文字や音声の指示でChatGPTがMacの画面を見ながらリアルタイムに操作する機能。従来のコンピューター操作より10倍以上速い、と同社。まずmacOSアプリのPro（EEA・英国・スイス除く）とBusiness Premiumに順次提供（AIBriefs まとめ）。",
+      "date": "2026-12-30",
+      "title": "Anthropic、Grokの学習に使われたとしてSpaceXとTeslaのClaude利用を停止",
+      "summary": "NYT報道によると、SpaceXの技術者が1年以上Claudeを使ってGrokの学習データを集めていた（個人アカウントや他社サービス経由も）。Anthropicは11月にSpaceXのアクセスを止め、Teslaの社員も数日間使えなくなった（AIBriefs まとめ）。",
       "url": "https://aibriefs.news/ai-news-today",
       "source": "AIBriefs"
     },
     {
-      "date": "2026-12-29",
-      "title": "AIは2027年「使うのは安く、作るのは高く」なる？ TechCrunchの年末展望",
-      "summary": "夏以降トークン消費は89%増えた一方、オープンウェイトモデルや推論の効率化で支出は横ばい。逆にGPU価格や金利の上昇でインフラ整備は高くつき、企業は最上位モデルの費用対効果を見直し始めている、という分析（TechCrunch）。",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch"
+      "date": "2026-12-30",
+      "title": "米下院、AI5社のCEOを2027年2月9日の公聴会に呼ぶ",
+      "summary": "米下院エネルギー・商業委員会が、Anthropic・Google・Meta・OpenAI・SpaceXのトップを証人に指名。各社が応じたかや議題は未発表。委員会は超党派で2027年に国のAI法を作りたい考え（IntelliGenews まとめ）。",
+      "url": "https://intelligenews.com/en/briefings/2026-12-30/",
+      "source": "IntelliGenews"
     },
     {
-      "date": "2026-12-29",
-      "title": "中国が初のAI基本法案を審議入り、日本もAI法への義務・罰則追加を加速",
-      "summary": "中国の立法機関に12月28日、81条のAI法草案が提出された（全文は未公開）。日本では12月25日に首相がAI法に義務と罰則を加える作業を急ぐよう指示し、強力なAIサービス提供者に重大な害の防止と国への報告を求める案が出ている。罰則額や対象の線引きは未定（IntelliGenews）。",
-      "url": "https://intelligenews.com/en/briefings/2026-12-29/",
+      "date": "2026-12-30",
+      "title": "Codex Cloud、iPhone／iPadアプリをブラウザでプレビュー可能に",
+      "summary": "OpenAIのCodex CloudでSwiftUIなどのiOSアプリを、Xcodeなしでその場で動かして確認できるようになった。署名や実機へのインストールには引き続きMacとXcodeが必要（AI Morning Brief／IntelliGenews まとめ）。",
+      "url": "https://www.aimorningbrief.dev/brief/2026-12-30",
+      "source": "AI Morning Brief"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "デジタル庁、政府AI基盤「源内」向けのLLMを公募",
+      "summary": "政府クラウド上で動き、提供元にデータを送らないことが条件。入札の締め切りは2027年1月27日（IntelliGenews まとめ）。",
+      "url": "https://intelligenews.com/en/briefings/2026-12-30/",
       "source": "IntelliGenews"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Anthropic、次のOpusから「事前学習の研究」への協力をブロックへ",
+      "summary": "データ・トークナイザー・アーキテクチャ・スケーリングなどの事前学習研究を、Claudeが手伝わないようにする方針。公開モデルのAI研究開発能力の伸びも抑えている、と説明（AIBriefs まとめ）。",
+      "url": "https://aibriefs.news/ai-news-today",
+      "source": "AIBriefs"
     }
   ],
   "lineups": [
