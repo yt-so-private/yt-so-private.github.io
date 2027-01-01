@@ -1,40 +1,33 @@
 {
-  "generatedAt": "2026-12-31T09:15:00+09:00",
+  "generatedAt": "2027-01-01T09:15:00+09:00",
   "items": [
     {
       "date": "2026-12-30",
-      "title": "Anthropic、Grokの学習に使われたとしてSpaceXとTeslaのClaude利用を停止",
-      "summary": "NYT報道によると、SpaceXの技術者が1年以上Claudeを使ってGrokの学習データを集めていた（個人アカウントや他社サービス経由も）。Anthropicは11月にSpaceXのアクセスを止め、Teslaの社員も数日間使えなくなった（AIBriefs まとめ）。",
-      "url": "https://aibriefs.news/ai-news-today",
-      "source": "AIBriefs"
+      "title": "Anthropic、ハッキングを防いだと発表。2027年は「新モデルよりセキュリティ優先」",
+      "summary": "Googleが「Gemini 4のコードが2モデル分コピーされた」と公表した同じ時期に、Anthropicにも似た攻撃があったが被害なし、とCEOがXで説明。開発が遅くなってもセキュリティに大きく投資すると表明（News Insight AI まとめ／Reuters・The Next Web）。",
+      "url": "https://news-insight-ai.web.app/en/news/20270101_ai-news-daily",
+      "source": "News Insight AI"
     },
     {
-      "date": "2026-12-30",
-      "title": "米下院、AI5社のCEOを2027年2月9日の公聴会に呼ぶ",
-      "summary": "米下院エネルギー・商業委員会が、Anthropic・Google・Meta・OpenAI・SpaceXのトップを証人に指名。各社が応じたかや議題は未発表。委員会は超党派で2027年に国のAI法を作りたい考え（IntelliGenews まとめ）。",
-      "url": "https://intelligenews.com/en/briefings/2026-12-30/",
+      "date": "2026-12-31",
+      "title": "中国、AI法の草案全文を公開。1月29日まで意見募集",
+      "summary": "中国がAI法の草案を全文公開し、パブリックコメントを受け付け中（News Insight AI まとめ）。",
+      "url": "https://news-insight-ai.web.app/en/news/20270101_ai-news-daily",
+      "source": "News Insight AI"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "韓国、公的窓口の職員がAIエージェントからの電話を切れるように",
+      "summary": "しつこい・長すぎる・乱暴なAIからの電話は職員が終了してよい、という緊急ガイドライン。「AIと分かったら全部切れる」案は見送り（IntelliGenews まとめ）。",
+      "url": "https://intelligenews.com/en/briefings/2026-12-31/",
       "source": "IntelliGenews"
     },
     {
-      "date": "2026-12-30",
-      "title": "Codex Cloud、iPhone／iPadアプリをブラウザでプレビュー可能に",
-      "summary": "OpenAIのCodex CloudでSwiftUIなどのiOSアプリを、Xcodeなしでその場で動かして確認できるようになった。署名や実機へのインストールには引き続きMacとXcodeが必要（AI Morning Brief／IntelliGenews まとめ）。",
-      "url": "https://www.aimorningbrief.dev/brief/2026-12-30",
-      "source": "AI Morning Brief"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "デジタル庁、政府AI基盤「源内」向けのLLMを公募",
-      "summary": "政府クラウド上で動き、提供元にデータを送らないことが条件。入札の締め切りは2027年1月27日（IntelliGenews まとめ）。",
-      "url": "https://intelligenews.com/en/briefings/2026-12-30/",
+      "date": "2026-12-31",
+      "title": "米5州の知事、強力なAIの開発元に「損害の責任」を求める原則を発表",
+      "summary": "NJ・PA・DE・VA・MDの知事が共同で5原則を公表。開発元が被害の責任を負い、第三者テストの費用も負担する案。まだ法案ではない。1月1日からはNY州とコロラド州の新しいAIルールも始まる（IntelliGenews まとめ）。",
+      "url": "https://intelligenews.com/en/briefings/2026-12-31/",
       "source": "IntelliGenews"
-    },
-    {
-      "date": "2026-12-30",
-      "title": "Anthropic、次のOpusから「事前学習の研究」への協力をブロックへ",
-      "summary": "データ・トークナイザー・アーキテクチャ・スケーリングなどの事前学習研究を、Claudeが手伝わないようにする方針。公開モデルのAI研究開発能力の伸びも抑えている、と説明（AIBriefs まとめ）。",
-      "url": "https://aibriefs.news/ai-news-today",
-      "source": "AIBriefs"
     }
   ],
   "lineups": [
